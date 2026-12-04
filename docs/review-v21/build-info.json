@@ -1,11 +1,11 @@
 {
   "version": "mobile-review-v21",
-  "builtAt": "2026-12-04T14:22:03.315Z",
+  "builtAt": "2026-12-04T14:44:29.009Z",
   "photos": "Original labeled UI samples only; no merchant photo candidates",
   "location": "Disabled in this UI review",
   "benefitsAsOf": "2026-08-26",
   "googleApis": "disabled",
-  "sourceRevision": "4fe66b8",
-  "uiRevision": "natural-area-drawing-20261204",
+  "sourceRevision": "e68e7da",
+  "uiRevision": "card-actions-loading-20261204",
   "base": "/tantomo-map-demo/review-v21/"
 }
