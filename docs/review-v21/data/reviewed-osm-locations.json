@@ -60,6 +60,17 @@
       "sourceUrl": "https://www.openstreetmap.org/copyright"
     },
     {
+      "id": "official-485c90348f5fdd",
+      "name": "村上商事株式会社 福知山インターセルフSS",
+      "address": "福知山市土師宮町1-93",
+      "coordinates": {
+        "lat": 35.2947283,
+        "lng": 135.1409152
+      },
+      "sourceUrl": "https://www.openstreetmap.org/way/667162740",
+      "verifiedAt": "2026-12-10"
+    },
+    {
       "id": "official-7f5dde9c662750",
       "name": "村上商事株式会社 福知山中央セルフSS",
       "address": "福知山市篠尾長ヶ坪137-3",
@@ -69,6 +80,17 @@
       },
       "sourceUrl": "https://www.openstreetmap.org/node/6984187203",
       "verifiedAt": "2026-10-07"
+    },
+    {
+      "id": "official-557a7812cd9c8b",
+      "name": "村上商事株式会社 綾部インターセルフSS",
+      "address": "綾部市宮代町前田6-8",
+      "coordinates": {
+        "lat": 35.3019937,
+        "lng": 135.2464786
+      },
+      "sourceUrl": "https://www.openstreetmap.org/node/5389005533",
+      "verifiedAt": "2026-12-10"
     },
     {
       "id": "official-e0f2a8981923ea",
@@ -113,6 +135,17 @@
       "sourceUrl": "https://www.openstreetmap.org/copyright"
     },
     {
+      "id": "official-1e4535372e0016",
+      "name": "リサイクルマート 福知山店",
+      "address": "福知山市土師宮町1-98-1",
+      "coordinates": {
+        "lat": 35.2941841,
+        "lng": 135.1414907
+      },
+      "sourceUrl": "https://www.openstreetmap.org/way/667162741",
+      "verifiedAt": "2026-12-10"
+    },
+    {
       "id": "official-de89a863692cf0",
       "name": "ひと粒 綾部店",
       "address": "綾部市味方町アミダジ8-2",
@@ -131,17 +164,6 @@
         "lng": 135.2981342
       },
       "sourceUrl": "https://www.openstreetmap.org/way/662017210",
-      "verifiedAt": "2026-10-07"
-    },
-    {
-      "id": "official-29cd0a1831454d",
-      "name": "和知うめはら",
-      "address": "船井郡京丹波町字升谷下子来73",
-      "coordinates": {
-        "lat": 35.2487051,
-        "lng": 135.4184168
-      },
-      "sourceUrl": "https://www.openstreetmap.org/way/545021596",
       "verifiedAt": "2026-10-07"
     },
     {
