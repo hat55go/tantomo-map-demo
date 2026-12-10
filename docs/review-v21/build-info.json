@@ -1,11 +1,11 @@
 {
   "version": "mobile-review-v21",
-  "builtAt": "2026-12-10T03:15:40.472Z",
+  "builtAt": "2026-12-10T03:44:42.525Z",
   "photos": "Labeled category samples for all stores without an approved photo",
   "location": "Disabled in this UI review",
   "benefitsAsOf": "2026-08-26",
   "googleApis": "disabled",
-  "sourceRevision": "847f19c",
-  "uiRevision": "location-overlap-audit-20261210",
+  "sourceRevision": "02bbe67",
+  "uiRevision": "shared-ayabe-office-20261210",
   "base": "/tantomo-map-demo/review-v21/"
 }
